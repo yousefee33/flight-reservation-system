@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+venv/
+env/
+build/
+dist/
+*.spec
+.idea/
+.vscode/
+*.egg-info/
+# flights.db  # Uncomment to ignore DB in git; include it if you want to submit a pre-populated DB

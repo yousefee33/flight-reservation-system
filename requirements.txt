@@ -1,0 +1,6 @@
+# Minimal requirements. tkinter and sqlite3 are part of the Python standard library.
+# Optional packages (use only if you want extras like a native datepicker):
+# tkcalendar==1.6.1
+# pillow==10.0.0
+
+pyinstaller
